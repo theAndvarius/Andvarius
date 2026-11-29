@@ -21,7 +21,7 @@ body {
 .gallery {
   column-count: 3;
   column-gap: 25px;
-  max-width: 1600px;
+  max-width: 1350px;
   margin: 0 auto;
 }
 
